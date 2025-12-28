@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TuteDude - 01: HTML Learning Demo Page</title>
+</head>
+<body>
+    <header id="heading">
+        <h1>🌮 Welcome to <mark>TuteDude</mark> 🥪</h1>
+        <p><i>A Project Designed by <strong>TuteDude</strong> to learn HTML</i></p>
+        <p>Best TuteDude in town since 2021</p>
+        <nav>
+            <ul>
+                <li><a href="#about">About TD</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#trivia">Taco Trivia</a></li>
+                <li><a href="#extras">Extras</a></li>
+                <li><a href="#feedback">Feedback Form</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <figure>
+            <img src="https://images.shiksha.com/mediadata/images/articles/1739779901phpxOdKq8_480x360.jpeg"
+                alt="TuteDude banner">
+            <figcaption>TuteDude and a Drink</figcaption>
+        </figure>
+        <hr>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About <abbr title="TuteDude">TD</abbr></h2>
+            <article>
+                <p><abbr title="TuteDude">TD</abbr> was founded in <time datetime="2021">2021</time>. This demo project was created by TuteDude for learning all major HTML tags 🥙.</p>
+                <blockquote>Level up your career with export mentorship & internships for FREE <cite>in TuteDude</cite></blockquote>
+            </article>
+            <hr>
+        </section>
+
+        <section id="menu">
+            <h2>Our Menu</h2>
+            <table border="2" rules="all">
+                <caption><strong>TuteDude Complete Taco Menu</strong></caption>
+
+                <thead>
+                    <tr>
+                        <th rowspan="2">Category</th>
+                        <th rowspan="2">Type</th>
+                        <th colspan="2">Small Portion</th>
+                        <th colspan="2">Large Portion</th>
+                    </tr>
+                    <tr>
+                        <th>Qty</th>
+                        <th>Price</th>
+                        <th>Qty</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td rowspan="6" align="center">TuteDude</td>
+                        <td>Crunchy (Beef)</td>
+                        <td>1</td>
+                        <td>$1.50</td>
+                        <td>3</td>
+                        <td>$3.25</td>
+                    </tr>
+                    <tr>
+                        <td>Crunchy (Chicken)</td>
+                        <td>1</td>
+                        <td>$1.75</td>
+                        <td>3</td>
+                        <td>$3.50</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="4">
+                            Crunchy (Veggie)
+                            <table border="2" rules="all">
+                                <caption><i>Nutrition Info</i></caption>
+                                <tr>
+                                    <th>Nutrient</th>
+                                    <th>Value</th>
+                                </tr>
+                                <tr>
+                                    <td>Calories</td>
+                                    <td>150 kcal</td>
+                                </tr>
+                                <tr>
+                                    <td>Protein</td>
+                                    <td>5 g</td>
+                                </tr>
+                                <tr>
+                                    <td>Fiber</td>
+                                    <td>4 g</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td rowspan="4">1</td>
+                        <td rowspan="4">$1.25</td>
+                        <td rowspan="4">3</td>
+                        <td rowspan="4">$3.00</td>
+                    </tr>
+                    <tr></tr>
+                    <tr></tr>
+                    <tr></tr>
+                    <tr>
+                        <td rowspan="2" align="center">Soft TuteDude</td>
+                        <td>Soft (Beef)</td>
+                        <td>2</td>
+                        <td>$3.50</td>
+                        <td>4</td>
+                        <td>$6.50</td>
+                    </tr>
+                    <tr>
+                        <td>Soft (Veggie)</td>
+                        <td>2</td>
+                        <td>$3.00</td>
+                        <td>4</td>
+                        <td>$5.50</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="4" align="center">Combos</td>
+                        <td>2 Crunchy + Drink</td>
+                        <td colspan="2">$4.50</td>
+                        <td colspan="2" rowspan="4">N/A</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="3">
+                            2 Soft + Drink
+                            <table border="2" rules="all">
+                                <caption><i>Combo Meals Nutrition<br>Facts</i></caption>
+                                <tr>
+                                    <th>Item</th>
+                                    <th>Calories</th>
+                                    <th>Sugar</th>
+                                </tr>
+                                <tr>
+                                    <td>Soft Taco</td>
+                                    <td>200 kcal</td>
+                                    <td>2 g</td>
+                                </tr>
+                                <tr>
+                                    <td>Drink</td>
+                                    <td>120 kcal</td>
+                                    <td>25 g</td>
+                                </tr>
+                                <tr>
+                                    <td><b>Total</b></td>
+                                    <td><b>320 kcal</b></td>
+                                    <td><b>27 g</b></td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td colspan="2" rowspan="3">$5.00</td>
+                    </tr>
+                    <tr></tr>
+                    <tr></tr>
+                    <tr>
+                        <td rowspan="2" align="center">Extras</td>
+                        <td>Chips & Salsa</td>
+                        <td colspan="4">$2.00</td>
+                    </tr>
+                    <tr>
+                        <td>Guacamole</td>
+                        <td colspan="4">$1.50</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="6">
+                            <b>Average Meal Price Range: $2.00 - $6.50</b>
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+            <br>
+            <a href="#heading">⬆ Back to Top ⬆</a>
+            <hr>
+        </section>
+
+        <section id="trivia">
+            <h2>Taco Trivia</h2>
+            <aside>
+                <details>
+                    <summary>When did TuteDude first appear in the United States?</summary>
+                    <p>TuteDude is an India-based e-learning platform founded in 2020 and headquartered in Haryana, India.</p>
+                </details>
+            </aside>
+            <hr>
+        </section>
+
+        <section id="extras">
+            <h2>Media Fun</h2>
+
+            <h3>Listen to Taco Music</h3>
+            <audio controls>
+                <source src="https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Sevish_-__nbsp_.mp3"
+                    type="audio/mp3">
+            </audio>
+
+            <h3>Watch Taco Video</h3>
+            <video controls>
+                <source src="http://media.w3.org/2010/05/sintel/trailer.webm" type="video/webm">
+            </video>
+            <hr>
+        </section>
+
+        <section id="feedback">
+            <h2>Give Us Your Feedback</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Your Info</legend>
+                    <p>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required placeholder="e.g. Steve Harrington">
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="e.g. mindflayer@gmail.com">
+                    </p>
+                    <p>
+                        <label for="Favorite">Favorite Taco:</label>
+                        <select id="Favorite" name="Favorite">
+                            <option value="crunchy">Crunchy</option>
+                            <option value="soft">Soft</option>
+                            <option value="combos">Combos</option>
+                            <option value="extras">Extras</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+                    <p>
+                        <label for="Message">Message:</label><br>
+                        <textarea id="Message" name="Message" rows="5" cols="40" placeholder="Type anything which you want to say......."></textarea>
+                    </p>
+                </fieldset>
+
+                <p><button type="submit">Submit</button></p>
+            </form>
+            <hr>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+
+        <address>
+            TuteDude Learning Platform<br>
+            AltF, Orchid Business Park<br>
+            Sector 48, Gurugram, Haryana<br>
+            <a href="mailto:support@tutedude.example">support@tutedude.example</a>
+        </address>
+
+        <p>&copy; <time datetime="2025">2025</time> TuteDude. All rights reserved.</p>
+    </footer>
+</body>
+</html>
